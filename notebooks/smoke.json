@@ -1,0 +1,9 @@
+{
+  "seed": 3407,
+  "batch_size": 16,
+  "accumulation": 2,
+  "max_steps": 6,
+  "checkpoint_interval": 1,
+  "max_gpu_session_hours": 0.15,
+  "expected_device": "T4"
+}

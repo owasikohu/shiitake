@@ -1,0 +1,30 @@
+[project]
+name = "shiitake-kaggle-environment"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = []
+
+[project.optional-dependencies]
+cpu = ["torch==2.7.1+cpu"]
+t4 = ["torch==2.7.1+cu118"]
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+conflicts = [[{extra = "cpu"}, {extra = "t4"}]]
+
+[tool.uv.sources]
+torch = [
+  {index = "torch-cpu", extra = "cpu"},
+  {index = "torch-cu118", extra = "t4"},
+]
+
+[[tool.uv.index]]
+name = "torch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "torch-cu118"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
