@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "ucd-data",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt",
+      "title": "UnicodeData.txt",
+      "version": "18.0.0",
+      "version_date": "2026-09-16",
+      "language": "en",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "0736451de439ae7baf1425136617da495e09ee5afbe6e394374db7009ea08950"
+    },
+    {
+      "id": "ucd-properties",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/DerivedCoreProperties.txt",
+      "title": "DerivedCoreProperties.txt",
+      "version": "18.0.0",
+      "version_date": "2026-09-16",
+      "language": "en",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "09c928886a178fcafd93c29e4bd59073a058e5a100b716d425cb563ab50f68c9"
+    },
+    {
+      "id": "ucd-emoji",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/emoji/emoji-data.txt",
+      "title": "emoji/emoji-data.txt",
+      "version": "18.0.0",
+      "version_date": "2026-09-16",
+      "language": "en",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "80d00f8e616a0ef27fd6b8de3b758c06383b5d917e2977709578e68baf733bf1"
+    },
+    {
+      "id": "ucd-names",
+      "url": "https://www.unicode.org/Public/18.0.0/ucd/NamesList.txt",
+      "title": "NamesList.txt",
+      "version": "18.0.0",
+      "version_date": "2026-09-16",
+      "language": "en",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "e0732f7cb47a08ee2186c83a18a91ae277126e8099b53c432b4c3e32488dac9b"
+    },
+    {
+      "id": "cldr-en",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/annotations/en.xml",
+      "title": "CLDR annotations/en.xml",
+      "version": "49",
+      "version_date": "2026-10-22",
+      "language": "en",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "14d0e9bb5003c085250df4ac7bd7ba1e26d92e74174d7a3a2f42dc16e07fb155"
+    },
+    {
+      "id": "cldr-derived-en",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/annotationsDerived/en.xml",
+      "title": "CLDR annotationsDerived/en.xml",
+      "version": "49",
+      "version_date": "2026-10-22",
+      "language": "en",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "a4a6c1a4c341d94179cb116623c5f44c47400a5bc55da483423ef7430ecf622e"
+    },
+    {
+      "id": "cldr-ja",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/annotations/ja.xml",
+      "title": "CLDR annotations/ja.xml",
+      "version": "49",
+      "version_date": "2026-10-22",
+      "language": "ja",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "74b6889ca7ad882b547e388a1e36a576ab4bdf00d12f59381eea286be44b15d3"
+    },
+    {
+      "id": "cldr-derived-ja",
+      "url": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/annotationsDerived/ja.xml",
+      "title": "CLDR annotationsDerived/ja.xml",
+      "version": "49",
+      "version_date": "2026-10-22",
+      "language": "ja",
+      "license": "Unicode-3.0",
+      "redistribute": true,
+      "sha256": "9e0c15fb0eeae7c7dd088cd082bcf55580a156a0e6b569f2ebc251b7b06c628f"
+    },
+    {
+      "id": "katex-symbols",
+      "url": "https://raw.githubusercontent.com/KaTeX/KaTeX/613c3da85b083f602c0d5265da0f735ddb728dbb/src/symbols.js",
+      "title": "src/symbols.js",
+      "version": "613c3da85b083f602c0d5265da0f735ddb728dbb",
+      "version_date": "2025-04-09",
+      "language": "en",
+      "license": "MIT",
+      "redistribute": true,
+      "sha256": "1f5f370c734fadf938e8165045d4d1bca7c1894a5a3f6b9d5cbd1a141d7c9fbd"
+    },
+    {
+      "id": "katex-docs",
+      "url": "https://raw.githubusercontent.com/KaTeX/KaTeX/613c3da85b083f602c0d5265da0f735ddb728dbb/docs/supported.md",
+      "title": "docs/supported.md",
+      "version": "613c3da85b083f602c0d5265da0f735ddb728dbb",
+      "version_date": "2025-04-09",
+      "language": "en",
+      "license": "MIT",
+      "redistribute": true,
+      "sha256": "044b54dcd4ae2d239ee337698fab1de0423e7b086c0e644a634f7ba9ed313c04"
+    }
+  ],
+  "licenses": {
+    "Unicode-3.0": {
+      "path": "licenses/unicode-license.txt",
+      "url": "https://www.unicode.org/license.txt",
+      "sha256": "e7a93b009565cfce55919a381437ac4db883e9da2126fa28b91d12732bc53d96"
+    },
+    "MIT": {
+      "path": "licenses/katex-license.txt",
+      "url": "https://raw.githubusercontent.com/KaTeX/KaTeX/613c3da85b083f602c0d5265da0f735ddb728dbb/LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+    }
+  }
+}
